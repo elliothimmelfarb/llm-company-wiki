@@ -9,13 +9,13 @@ Read `docs/wiki-conventions.md` first. The check has two parts, one mechanical a
 
 ## Mechanical
 
-Run `python3 scripts/wiki_lint.py`. It reports dead links, pages with no sources, sources that do not exist, orphans and pages missing from the index. Exit code 1 means findings. Fix these directly, unless a fix would mean inventing a source. In that case mark the claim `[unverified]` and report it.
+Run `python3 scripts/wiki_lint.py`. It reports dead links, pages with no sources, sources that do not exist, orphans, and pages missing from the index. Exit code 1 means findings. Fix these directly, unless a fix would mean inventing a source. In that case mark the claim `[unverified]` and report it.
 
 ## Reading
 
 The script cannot do these, so go through the wiki and look for:
 
-- **Conflicts:** two pages that disagree on a date, an amount, a name or a status.
+- **Conflicts:** two pages that disagree on a date, an amount, a name, or a status.
 - **Staleness:** a page whose `updated:` date is older than the `created:` date of a source page that lists it under what it changed, or a status block older than a related log line.
 - **Obligations drift:** a duty with a stated consequence and no row in `topics/obligations.md`, or a row whose matter is closed.
 - **Overclaims:** a sentence that says more than the source it cites.

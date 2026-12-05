@@ -1,6 +1,6 @@
 ---
 name: compound
-description: Save what a working session learned into the company wiki. Use when a session winds down, or when asked to compound, wrap up or capture this conversation. Offer it if a long session produced facts or decisions the wiki does not hold.
+description: Save what a working session learned into the company wiki. Use when a session winds down, or when asked to compound, wrap up, or capture this conversation. Offer it if a long session produced facts or decisions the wiki does not hold.
 ---
 
 # Compound
