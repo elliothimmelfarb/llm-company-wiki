@@ -1,6 +1,6 @@
 ---
 name: query
-description: Look up answers about the company in the wiki. Use for any question about clients, suppliers, contracts, money owed, deadlines or who said what, before looking anywhere else.
+description: Look up answers about the company in the wiki. Use for any question about clients, suppliers, contracts, money owed, deadlines, or who said what, before looking anywhere else.
 ---
 
 # Query
